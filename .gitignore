@@ -19,3 +19,8 @@ dist/*.map
 /package.json
 /README.md
 /test
+
+# Local environment files: never commit secrets
+.env
+.env.*
+!.env.example
